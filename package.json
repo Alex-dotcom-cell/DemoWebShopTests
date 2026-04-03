@@ -1,0 +1,11 @@
+{
+  "name": "demowebshoptests",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "npx playwright test --headed"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.39.0"
+  }
+}
